@@ -102,3 +102,6 @@ All 12 tests passed successfully:
 
 https://www.saucedemo.com
 
+### Challenges and Learning Reflection
+
+The main challenge in this project was understanding Cypress commands and writing reliable end-to-end test cases. I learned how to interact with web elements, validate successful and unsuccessful login attempts, and navigate between pages. Implementing custom commands and aliases helped me understand how to reuse test code and organize test cases. I also learned how different assertions can verify visibility, text, attributes, and element absence. Overall, this project improved my understanding of automated browser testing and test organization using Cypress.
